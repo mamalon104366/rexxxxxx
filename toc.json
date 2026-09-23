@@ -1,0 +1,172 @@
+[
+  {
+    "lvl": 1,
+    "text": "1. Introducción",
+    "page": 3
+  },
+  {
+    "lvl": 2,
+    "text": "1.1 Objetivo general",
+    "page": 3
+  },
+  {
+    "lvl": 2,
+    "text": "1.2 Objetivos específicos",
+    "page": 3
+  },
+  {
+    "lvl": 2,
+    "text": "1.3 Alcance y limitaciones",
+    "page": 4
+  },
+  {
+    "lvl": 1,
+    "text": "2. Marco de referencia",
+    "page": 5
+  },
+  {
+    "lvl": 2,
+    "text": "2.1 Componentes del entorno",
+    "page": 5
+  },
+  {
+    "lvl": 2,
+    "text": "2.2 Rutas de instalación",
+    "page": 5
+  },
+  {
+    "lvl": 2,
+    "text": "2.3 Precisión sobre las versiones",
+    "page": 6
+  },
+  {
+    "lvl": 1,
+    "text": "3. Metodología",
+    "page": 7
+  },
+  {
+    "lvl": 2,
+    "text": "3.1 Equipo de verificación",
+    "page": 7
+  },
+  {
+    "lvl": 2,
+    "text": "3.2 Criterio de aceptación",
+    "page": 7
+  },
+  {
+    "lvl": 1,
+    "text": "4. Desarrollo de la instalación",
+    "page": 8
+  },
+  {
+    "lvl": 2,
+    "text": "4.1 Paso 1. Instalación de Node.js",
+    "page": 8
+  },
+  {
+    "lvl": 2,
+    "text": "4.2 Paso 2. Creación del proyecto con Expo",
+    "page": 9
+  },
+  {
+    "lvl": 2,
+    "text": "4.3 Paso 3. Servidor de desarrollo y Expo Go",
+    "page": 11
+  },
+  {
+    "lvl": 2,
+    "text": "4.4 Paso 4. Android Studio y el SDK",
+    "page": 13
+  },
+  {
+    "lvl": 2,
+    "text": "4.5 Paso 5. Variables de entorno",
+    "page": 15
+  },
+  {
+    "lvl": 2,
+    "text": "4.6 Paso 6. Emulador y compilación de desarrollo",
+    "page": 16
+  },
+  {
+    "lvl": 2,
+    "text": "4.7 Paso 7. Diagnóstico con expo-doctor",
+    "page": 16
+  },
+  {
+    "lvl": 1,
+    "text": "5. Pruebas funcionales",
+    "page": 19
+  },
+  {
+    "lvl": 2,
+    "text": "5.1 Desarrollo de la primera pantalla",
+    "page": 19
+  },
+  {
+    "lvl": 2,
+    "text": "5.2 Prueba 1. Estado del componente",
+    "page": 20
+  },
+  {
+    "lvl": 2,
+    "text": "5.3 Prueba 2. Recarga en caliente con conservación del estado",
+    "page": 20
+  },
+  {
+    "lvl": 2,
+    "text": "5.4 Prueba 3. Reproducción controlada de un error",
+    "page": 21
+  },
+  {
+    "lvl": 2,
+    "text": "5.5 Prueba 4. Disposición en fila y reinicio del estado",
+    "page": 23
+  },
+  {
+    "lvl": 2,
+    "text": "5.6 Prueba 5. Verificación de tipos",
+    "page": 24
+  },
+  {
+    "lvl": 2,
+    "text": "5.7 Resumen de resultados",
+    "page": 24
+  },
+  {
+    "lvl": 1,
+    "text": "6. Errores frecuentes y su tratamiento",
+    "page": 25
+  },
+  {
+    "lvl": 1,
+    "text": "7. Diferencias observadas respecto de la guía",
+    "page": 25
+  },
+  {
+    "lvl": 1,
+    "text": "8. Compilación en la nube con EAS",
+    "page": 26
+  },
+  {
+    "lvl": 1,
+    "text": "9. Conclusiones",
+    "page": 28
+  },
+  {
+    "lvl": 1,
+    "text": "10. Referencias",
+    "page": 29
+  },
+  {
+    "lvl": 1,
+    "text": "Anexo A. Comandos de uso frecuente",
+    "page": 30
+  },
+  {
+    "lvl": 1,
+    "text": "Anexo B. Código final de la pantalla",
+    "page": 30
+  }
+]
